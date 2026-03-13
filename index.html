@@ -1,0 +1,174 @@
+<!DOCTYPE html> <!--declaração do tipo de documento HTML5-->
+<html lang="pt-br"> <!--elemento raiz de todo o projeto-->
+
+<head> <!--onde colocamos os metados-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aula prática sobre tags HTML e semânticas">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Teoria base</title>
+</head>
+
+<body> <!--o corpo visual da págima-->
+    <header>
+        <h1>Comandos Basicos HTML</h1>
+    </header>
+    <main> <!--conteúdo principal da página-->
+        <section> <!--divide o conteúdo em seções temáticas-->
+            <h2> <!--tag de subtitulo-->
+                Interação com o usuário.
+            </h2>
+            <p>Ao utilizarmos a tag <strong>"strong"</strong> deixamos a palavra destacada com ênfase em negrito e essa
+                palavra chave para o navegador. Outra tag que também tem essa função é a <em>"em"</em>, nesse caso em
+                itálico.
+            </p>
+
+            <form> <!--container para coletar informações-->
+                <fieldset> <!--agrupa os elementos relacionados dentro de uma borda-->
+                    <legend> <!--legenda para o agrupamento-->
+                        Formulário de feedback
+                    </legend>
+
+                    <label for="name">
+                        Digite seu nome:
+                    </label>
+                    <input id="name" type="text" placeholder="Digite aqui...">
+                    <br> <!--pular uma linha-->
+                    <hr> <!--coloca uma linha na horizontal-->
+                    <label for="email">
+                        Digite seu e-mail
+                    </label>
+                    <input id="email" type="email" placeholder="Digite aqui...">
+                    <br>
+                    <hr>
+                    <label for="confirmaEmail">
+                        Digite seu e-mail
+                    </label>
+                    <input id="confirmaEmail" type="email" placeholder="Digite aqui...">
+                    <br>
+                    <hr>
+                    <label for="senha">
+                        Digite sua senha
+                    </label>
+                    <input id="senha" type="password" placeholder="Digite aqui...">
+                    <br>
+                    <hr>
+                    <label for="confirmaSenha">
+                        Digite sua senha
+                    </label>
+                    <input id="confirmaSenha" type="password" placeholder="Digite aqui...">
+                    <br>
+                    <hr>
+                    <label for="birthdate">Data de nascimento:</label>
+                    <input id="birthdate" type="date"> <!--Campo específico para calendários-->
+                    <br>
+                    <hr>
+                    <p>Você é um programador?</p>
+                    <input type="radio" id="dev-yes" name="dev" value="sim"><label for="dev-yes">Sim</label>
+                    <input type="radio" id="dev-no" name="dev" value="nao"><label for="dev-no">Não</label>
+                    <br>
+                    <hr>
+                    <label>Quais tecnologias você utiliza?</label>
+                    <br>
+                    <label for="html"><input id="html" type="checkbox"> HTML</label> <!--Múltipla escolha-->
+                    <label for="css"><input id="css" type="checkbox"> CSS</label>
+                    <label for="js"><input id="js" type="checkbox"> JS</label>
+                    <label for="java"><input id="java" type="checkbox"> Java</label>
+                    <label for="python"><input id="python" type="checkbox"> Python</label>
+                    <label for="chatgpt"><input id="chatgpt" type="checkbox"> ChatGPT</label>
+                    <label for="gemini"><input id="gemini" type="checkbox"> Gemini</label>
+                    <br>
+                    <hr>
+                    <label for="comments">Comentários:</label><br>
+                    <textarea id="comments" rows="5" cols="100"> Eu sou uma área de texto para mensagens...</textarea>
+                </fieldset>
+                <button onclick="envio()" type="button">Enviar Formulário</button>
+                <p id="messageGreats"></p>
+            </form>
+
+        </section>
+
+        <section>
+            <h2>Dados estruturados</h2>
+            <table border="1"> <!--cria uma tabela, utiliza-se o atributo border para delimitar essa tabela-->
+                <thead> <!--Cabeçalho da tabela-->
+                    <tr>Linha da tabela
+                        <th>Célula de título da tabela</th>
+                        <th>Função</th>
+                    </tr>
+                </thead>
+                <tbody> <!--Corpo da tabela-->
+                    <tr>
+                        <td> <!--Dado/informação comum-->
+                            &lt;td&gt
+                        </td>
+                        <td>Exibe a informação na linha</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            &lt;th&gt
+                        </td>
+                        <td>Exibe a informação do cabecario da tabela</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            &lt;tr&gt
+                        </td>
+                        <td>Exibe a informação da coluna</td>
+                    </tr>
+                </tbody>
+                <tfoot> <!--Rodapé da tabela-->
+                    <tr>
+                        <td colspan="2">Fim da demonstração de uma tabela</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>Recursos Visuais</h2>
+            <figure><!--Agrupa a imagem e a legenda-->
+                <img src="caminho/da/imagem.png" alt="Descrição da imagem para acessibilidade">
+                <figcaption> <!--Legenda específica da imagem-->
+                    A tagcaption é utilizada dentro da tag figure para inserir a legenda relacionada imagem
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Texto, lista, e descrições</h2>
+            <h1>Título principal</h1>
+            <p>Enquanto a tag h2 escreve um subtítulo, a tag h1 fica responsável por descrever o título principal de uma
+                página</p>
+            <br>
+            <hr>
+            <h2>Lista</h2>
+            <p>Existem dois tipos principais de lista html: As listas ordenadas (numeradas) e as não ordernadas
+                (pontuadas/com marcadores)</p>
+            <ul> <!--Lista não ordenada-->
+                <li>Item da lista 1</li> <!--Item individual da lista-->
+                <li>Item da lista 2</li>
+            </ul>
+
+            <ol>
+                <li>Corinthians</li>
+                <li>O resto</li>
+                <li>Asa de arapiraca</li>
+                <li>Criciuma</li>
+            </ol>
+            <br>
+            <hr>
+            <h2>Elementos retráteis/descrições</h2>
+            <details> <!--Cria um elemento retrátil que oculta as informações-->
+                <summary> <!--O título clicavel do elemento detail-->
+                    Clique aqui para saber mais...
+                </summary>
+                <p>O palmeiras não tem mundial</p>
+            </details>
+
+        </section>
+    </main>
+</body>
+
+</html>
